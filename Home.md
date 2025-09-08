@@ -5,12 +5,6 @@ DataGen is an AI-powered toolkit that generates realistic synthetic datasets in 
 [Try the Live Demo](https://huggingface.co/spaces/lisekarimi/datagen)
 
 📂 Wiki Menu
-
-Data Architecture 
-CI/CD
-
-Development 
-
 - [🏠 Home](Home)
 - [🏗️ Architecture](architecture)  → Learn how DataGen processes prompts into structured datasets
 - [⚙️ CI CD](cicd) → Explore automation, testing, and deployment workflows
