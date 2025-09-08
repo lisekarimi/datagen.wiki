@@ -4,6 +4,7 @@
 
 ### 🔧 System Requirements
 - Python 3.11+
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 - [uv package manager](https://docs.astral.sh/uv/getting-started/installation/)
 - **Make:** `winget install GnuWin32.Make` (Windows) | `brew install make` (macOS) | `sudo apt install make` (Linux)
 
